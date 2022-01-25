@@ -1,5 +1,5 @@
 # EvDev
-* www.link.com - sample link and description
+* https://python-evdev.readthedocs.io/en/latest/ - Introduction to EvDev
 
 # [new-lg4ff](https://github.com/berarma/new-lg4ff)
 + works with g27 model
