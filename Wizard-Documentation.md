@@ -4,6 +4,9 @@
 # [new-lg4ff](https://github.com/berarma/new-lg4ff)
 + works with g27 model
 
-## TEST
-
-### TEST
+# Automatic Control Transfer
+## CARLA Sensors
+* Collision Sensor - hit another object
+* Lane Invasion Sensor - crossed a lane line
+* GNSS Sensor - Lat and long
+* IMU Sensor - acceleration values
