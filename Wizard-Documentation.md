@@ -8,6 +8,7 @@ v095/blob/scenario_ui_merged/manual_control_steeringwheel.py - enable force feed
 * https://www.kernel.org/doc/html/latest/input/ff.html - Intro to FF devices using Linux.
 * It would likely be good to read more of the Linux kernel documentation for information about 
 both force feedback and joystick inputs generally.
+* https://python-evdev.readthedocs.io/en/latest/ - Python wrapper/binding for evdev
 
 ## [new-lg4ff](https://github.com/berarma/new-lg4ff)
 + works with G27 model (test with G29)
