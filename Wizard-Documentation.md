@@ -2,6 +2,7 @@
 
 ## EvDev
 * https://python-evdev.readthedocs.io/en/latest/ - Introduction to EvDev
+* https://github.com/damascenodiego/scenario_runner-v095/blob/scenario_ui_merged/manual_control_steeringwheel.py - enable force feedback
 
 ## [new-lg4ff](https://github.com/berarma/new-lg4ff)
 + works with G27 model (test with G29)
