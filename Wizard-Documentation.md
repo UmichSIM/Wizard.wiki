@@ -2,7 +2,7 @@
 * https://python-evdev.readthedocs.io/en/latest/ - Introduction to EvDev
 
 # [new-lg4ff](https://github.com/berarma/new-lg4ff)
-+ works with g27 model
++ works with G27 model (want to test with G29)
 
 # Automatic Control Transfer
 ## CARLA Sensors
