@@ -1,8 +1,13 @@
 # Racing Wheel on Linux
 * https://github.com/carla-simulator/carla/issues/88 - Discussion on using steering wheel in carla
+
 ## EvDev
 * https://python-evdev.readthedocs.io/en/latest/ - Introduction to EvDev
-* https://github.com/damascenodiego/scenario_runner-v095/blob/scenario_ui_merged/manual_control_steeringwheel.py - enable force feedback
+* https://github.com/damascenodiego/scenario_runner-
+v095/blob/scenario_ui_merged/manual_control_steeringwheel.py - enable force feedback
+* https://www.kernel.org/doc/html/latest/input/ff.html - Intro to FF devices using Linux.
+* It would likely be good to read more of the Linux kernel documentation for information about 
+both force feedback and joystick inputs generally.
 
 ## [new-lg4ff](https://github.com/berarma/new-lg4ff)
 + works with G27 model (test with G29)
