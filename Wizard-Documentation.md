@@ -1,5 +1,5 @@
 # Racing Wheel on Linux
-
+* https://github.com/carla-simulator/carla/issues/88 - Discussion on using steering wheel in carla
 ## EvDev
 * https://python-evdev.readthedocs.io/en/latest/ - Introduction to EvDev
 * https://github.com/damascenodiego/scenario_runner-v095/blob/scenario_ui_merged/manual_control_steeringwheel.py - enable force feedback
