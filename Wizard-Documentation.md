@@ -1,6 +1,6 @@
 # Racing Wheel on Linux
 
-## Connecting
+## Connecting to G920 model
 ### Identifying
 ```shell
 $ lsusb
@@ -35,6 +35,7 @@ $ ffcfstress -d /dev/input/event15
         position                   center                     force
 <-----------|***********+ <-----------|***********> <----------+|----------->
 ```
++ GUI tool oversteer available
 
 ## References
 * https://wiki.archlinux.org/title/Logitech_Racing_Wheel - ArchWiki on Racing wheel
