@@ -8,6 +8,7 @@
 * https://github.com/carla-simulator/carla/issues/88 - Discussion on using steering wheel in carla
 * It would likely be good to read more of the Linux kernel documentation for information about 
 both force feedback and joystick inputs generally.
+* https://python-evdev.readthedocs.io/en/latest/tutorial.html - tutorial on reading events
 
 ## [new-lg4ff](https://github.com/berarma/new-lg4ff)
 + works with G27 model (test with G29)
