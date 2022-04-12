@@ -2,7 +2,7 @@
 
 
 ## EvDev
-For us, EvDev is used to control the force feedback of steering wheel controllers.
+For us, EvDev is used to control the force feedback and read the inputs of steering wheel controllers.
 * https://python-evdev.readthedocs.io/en/latest/ - Introduction to EvDev
 * https://github.com/damascenodiego/scenario_runner-v095/blob/scenario_ui_merged/manual_control_steeringwheel.py - enable force feedback
 * https://www.kernel.org/doc/html/latest/input/ff.html - Intro to FF devices using Linux.
