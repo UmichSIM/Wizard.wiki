@@ -1,5 +1,8 @@
 # Logitech Force Feedback Protocol
 
+This is basically a collection of resources exploring the low level interface to Logitech steering wheels.
+This information was more relevant for when the team was pursing Force Feedback support in Windows.
+
 ## HID Protocol 
 * https://opensource.logitech.com/wiki/Technical_Information/
 ## Good Information about forces
